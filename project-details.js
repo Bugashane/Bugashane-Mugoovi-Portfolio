@@ -23,6 +23,14 @@ window.projectDetails = {
       ]
     }
   ],
+  "twice": [
+    {
+      title: "Overview",
+      items: [
+        "TWICE (working title) is a narrative drama short in pre-production. Four college friends face the fallout of a difficult week as two conversations unfold in parallel, connected by a live text thread. The advice sounds simple, but carries a deeper weight."
+      ]
+    }
+  ],
   "wartime": [
     {
       title: "Overview",

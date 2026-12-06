@@ -84,7 +84,7 @@ function projectTagsMarkup() {
   ];
   if (project.slug === "finding-your-dog") tags.push(`<span class="status-pill">${project.productionStatus}</span>`);
   if (project.roleTag) tags.push(`<span class="status-pill role-pill">${project.roleTag}</span>`);
-  if (project.tempPoster) tags.push(`<span class="status-pill temp-poster-pill">Temporary Poster</span>`);
+  if (project.tempPoster) tags.push(`<span class="status-pill temp-poster-pill">${project.posterNote || "Temporary Poster"}</span>`);
   return tags.join("");
 }
 
@@ -176,17 +176,30 @@ function renderGallery(project) {
   if (project.slug === "wartime") return "";
 
   const gallery = window.projectGalleries?.[project.slug];
-  if (!gallery?.length) return "";
+  if (!gallery?.length) {
+    if (!project.stillsPlaceholder) return "";
+
+    return `
+      <section class="project-gallery project-gallery-placeholder" aria-label="${project.title} gallery placeholder">
+        <div class="gallery-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>Production Stills</h2>
+        </div>
+        <p class="project-assets-placeholder">${project.stillsPlaceholder}</p>
+      </section>
+    `;
+  }
 
   gallery.forEach((image, index) => {
-    image.alt = `${project.title} production photo ${index + 1}, ${project.imageSummary}; Bugashane Mugoovi served as ${project.role}.`;
+    const imageLabel = project.galleryImageLabel || "production photo";
+    image.alt = `${project.title} ${imageLabel} ${index + 1}, ${project.imageSummary}; Bugashane Mugoovi served as ${project.role}.`;
   });
 
   return `
     <section class="project-gallery" aria-label="${project.title} photo gallery">
       <div class="gallery-heading">
-        <p class="eyebrow">Gallery</p>
-        <h2>Production Photos</h2>
+        <p class="eyebrow">${project.galleryEyebrow || "BTS"}</p>
+        <h2>${project.galleryTitle || "Behind-the-Scenes Photos"}</h2>
       </div>
       <div class="gallery-grid">
         ${gallery
@@ -334,16 +347,20 @@ detail.innerHTML = `
     <a class="back-link" href="${homeHref}">Back</a>
     <div class="project-poster-frame">
       ${posterMarkup(project, projectIndex)}
-      ${project.tempPoster ? `<span class="project-poster-badge">Temporary Poster</span>` : ""}
+      ${project.tempPoster ? `<span class="project-poster-badge">${project.posterNote || "Temporary Poster"}</span>` : ""}
     </div>
     <div class="project-info">
       <div class="project-tags">${projectTagsMarkup()}</div>
       <h1>${project.title}</h1>
+      ${project.tagline ? `<p class="project-tagline">${project.tagline}</p>` : ""}
       <p class="project-logline">${project.logline}</p>
       <div class="panel-meta">
         ${project.year ? `<span>${project.year}</span>` : ""}
+        ${project.runtime ? `<span>${project.runtime}</span>` : ""}
+        ${project.genre ? `<span>${project.genre}</span>` : ""}
         ${project.role ? `<span>${project.role}</span>` : ""}
         ${project.productionStatus ? `<span>${project.productionStatus}</span>` : ""}
+        ${project.location ? `<span>${project.location}</span>` : ""}
         <span>${project.format}</span>
       </div>
       ${renderHeroDetail(heroDetail)}

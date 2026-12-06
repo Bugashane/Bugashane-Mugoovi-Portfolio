@@ -296,6 +296,22 @@ window.projectGalleries = {
       "src": "assets/gallery/trails-end/08-img-4560.jpg",
       "alt": "Trail's End production photo 8"
     },
+  ],
+  "the-last-round": [
+    { "src": "assets/gallery/the-last-round/wednesday-img_6989.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/wednesday-img_6998.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/wednesday-img_7003.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/wednesday-img_7007.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/wednesday-img_7016.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/wednesday-img_7027.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/wednesday-img_7061.jpg", "alt": "The Last Round behind-the-scenes photo from Wednesday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7002.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7017.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7039.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7055.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7074.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7086.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" },
+    { "src": "assets/gallery/the-last-round/thursday-img_7099.jpg", "alt": "The Last Round behind-the-scenes photo from Thursday" }
   ]
 };
 

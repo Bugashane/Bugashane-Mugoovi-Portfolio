@@ -1005,6 +1005,14 @@ button {
   line-height: 1.5;
 }
 
+.project-tagline {
+  margin: -4px 0 12px;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
 .upcoming-note {
   color: var(--muted);
   line-height: 1.65;
@@ -1122,6 +1130,14 @@ button {
   margin: 0;
   font-size: clamp(1.45rem, 3vw, 2.35rem);
   line-height: 1;
+}
+
+.project-assets-placeholder {
+  margin: 0;
+  padding: 18px;
+  border: 1px dashed rgba(209, 173, 98, 0.58);
+  border-radius: 12px;
+  color: var(--muted);
 }
 
 .gallery-grid {
